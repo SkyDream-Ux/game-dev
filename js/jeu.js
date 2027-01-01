@@ -304,3 +304,9 @@ document.getElementById("bouton-recommencer").addEventListener("click", function
 construireFormulaire();
 nouvellePartie();
 afficherPreparation();
+
+// Installation sur le téléphone : le service worker rend le jeu
+// installable comme une vraie appli, et jouable hors ligne.
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js");
+}

@@ -20,6 +20,7 @@ Objectif : 3 000 € de trésorerie et 4 étoiles en 30 jours, sinon le bail n'e
 - [X] Préparations à l'avance : service rapide, contre service à la commande plus lent
 - [X] Météo qui oriente les envies : salades au soleil, burgers sous la pluie
 - [X] Objectif sur 30 jours : 3 000 € et 4 étoiles
+- [X] Installable sur le téléphone : manifest, icône, service worker réseau d'abord
 
 ## Idées pour la suite
 - [ ] Événements : panne de frigo, contrôle d'hygiène, client célèbre, rupture chez le fournisseur
