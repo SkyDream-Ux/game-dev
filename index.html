@@ -9,33 +9,30 @@
 <body>
   <header>
     <h1>🍽️ Le Petit Resto</h1>
-    <p class="sous-titre">Tu reprends un petit restaurant. À toi de le faire vivre.</p>
+    <p class="sous-titre">Objectif : 3 000 € de trésorerie et 4 étoiles en 30 jours, sinon le bail n'est pas renouvelé.</p>
   </header>
 
   <main>
     <section id="bandeau-etat">
-      <div><span class="etiquette">Jour</span><strong id="etat-jour">1</strong></div>
+      <div><span class="etiquette">Jour</span><strong id="etat-jour">1 / 30</strong></div>
       <div><span class="etiquette">Trésorerie</span><strong id="etat-argent">1 000 €</strong></div>
       <div><span class="etiquette">Réputation</span><strong id="etat-reputation">⭐⭐⭐</strong></div>
-      <div><span class="etiquette">Stock</span><strong id="etat-stock">0 repas</strong></div>
+      <div><span class="etiquette">Objectif</span><strong id="etat-objectif">3 000 €</strong></div>
     </section>
 
     <section id="ecran-preparation">
-      <h2>🌅 Le matin — préparation</h2>
+      <h2>🌅 Le matin — mise en place</h2>
       <p id="meteo-jour"></p>
+      <p class="aide">Commande tes ingrédients, puis prépare tes plats à l'avance. Un plat préparé se sert vite ; un plat non préparé ralentit le service. Les ingrédients non utilisés sont perdus le soir.</p>
 
-      <label>Commander des ingrédients
-        <span class="aide">1 portion = 1 repas servi. 4 € la portion, périssable le soir même.</span>
-        <input type="number" id="champ-commande" min="0" step="5" value="40">
-      </label>
+      <h3>🛒 Commande d'ingrédients</h3>
+      <div id="commande-ingredients"></div>
 
-      <label>Prix du menu
-        <span class="aide">Trop cher, la salle se vide. Trop bas, tu travailles pour rien.</span>
-        <input type="number" id="champ-prix" min="5" max="40" step="1" value="14"> €
-      </label>
+      <h3>👨‍🍳 Préparations et prix</h3>
+      <div id="carte-plats"></div>
 
       <label>Équipiers en service
-        <span class="aide">Chacun sert jusqu'à 25 clients par jour. 80 € par équipier et par jour.</span>
+        <span class="aide">Chacun sert jusqu'à 25 plats préparés, ou 15 à la commande. 80 € par équipier et par jour.</span>
         <input type="number" id="champ-equipe" min="1" max="6" step="1" value="2">
       </label>
 
@@ -50,7 +47,7 @@
     </section>
 
     <section id="ecran-fin" hidden>
-      <h2>💸 Faillite</h2>
+      <h2 id="fin-titre">💸 Faillite</h2>
       <p id="fin-contenu"></p>
       <button id="bouton-recommencer">Reprendre un nouveau restaurant</button>
     </section>
