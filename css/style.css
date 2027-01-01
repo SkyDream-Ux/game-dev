@@ -97,3 +97,15 @@ button:active { background: #cf6d17; }
 #bilan-contenu p { margin: 6px 0; }
 .positif { color: #1e8449; font-weight: 700; }
 .negatif { color: #c0392b; font-weight: 700; }
+
+h3 { margin: 20px 0 4px; }
+
+.plat {
+  border: 1px solid #ead9c2;
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin: 10px 0;
+  background: #fffaf2;
+}
+
+.plat label { margin: 8px 0; }

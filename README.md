@@ -8,20 +8,24 @@ Tu reprends un petit restaurant. Chaque jour de jeu :
 - **Le service** : les clients arrivent selon la réputation, le prix et la météo ; stock ou équipe insuffisants, des clients repartent
 - **Le soir** : bilan, recettes, coûts, bénéfice, réputation
 
-Objectif : faire grandir le restaurant sans passer sous zéro en trésorerie.
+Objectif : 3 000 € de trésorerie et 4 étoiles en 30 jours, sinon le bail n'est pas renouvelé.
 
 ## État du jeu
 - [X] Boucle de base : préparation, service, bilan, jour suivant
 - [X] Météo du jour influençant la fréquentation
 - [X] Réputation de 0 à 100, affichée en étoiles
 - [X] Faillite si la trésorerie passe sous zéro
+- [X] Carte de trois plats : burger, salade, plat du jour, recettes et marges différentes
+- [X] Ingrédients partagés entre plats, commande le matin, perte le soir
+- [X] Préparations à l'avance : service rapide, contre service à la commande plus lent
+- [X] Météo qui oriente les envies : salades au soleil, burgers sous la pluie
+- [X] Objectif sur 30 jours : 3 000 € et 4 étoiles
 
 ## Idées pour la suite
 - [ ] Événements : panne de frigo, contrôle d'hygiène, client célèbre, rupture chez le fournisseur
-- [ ] Carte des plats : plusieurs menus, ingrédients différents, marges différentes
 - [ ] Améliorations : nouvelle cuisine, terrasse, salle agrandie
 - [ ] Équipe : embaucher, former, fatigue et moral
-- [ ] Objectifs : survivre 30 jours, atteindre 5 étoiles, ouvrir un second restaurant
+- [ ] Objectifs suivants : atteindre 5 étoiles, ouvrir un second restaurant
 - [ ] Sauvegarde de la partie
 
 ## Organisation du code
